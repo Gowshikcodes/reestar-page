@@ -1,0 +1,73 @@
+body{
+    background-color: black;
+    color: white;
+}
+.header{
+    background-color: bisque;
+}
+.header h2{
+    color: black;
+}
+
+.a{
+    display: inline;
+    color: black;
+    cursor:pointer;
+}
+.a:hover{
+    color: white;
+}
+h3:hover{
+    color: yellowgreen;
+}
+.b:hover{
+    background-color: cadetblue;
+}
+h2{
+    margin: 5px;
+}
+.b{
+    background-color: white;
+    color: black;
+    display: inline-block;
+    width: 200px;
+    height: 300px;
+    border: 2px solid black;
+    margin-top: 15px;
+    cursor: grabbing;
+    
+
+}
+h3{
+    margin-top: 150px;
+    margin-bottom: 0;
+    background-color: black;
+    color: white;
+    text-align:center;
+    width: 100px;
+    margin-left: 50px;
+    padding: 3px;
+    cursor: pointer;
+}
+.product{
+    text-align: center;
+    background-color: white;
+    color: black;
+    margin-top:  10px;
+    margin-bottom: 10px;
+    height: 400px;
+    width: 100%;
+}
+.contact{
+    text-align: center;
+}
+h4{
+    background-color: yellow;
+    width: 500px;
+    color: black;
+    margin-left: 30%;
+    padding: 3px;
+}
+table{
+    margin-left: 400px;
+}
